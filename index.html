@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COVID-19 Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>COVID-19 Global Dashboard</h1>
+        <p>Data sourced from Johns Hopkins University CSSE</p>
+        <p class="attribution">Made by Ayush Parte and Himanshu Chatrasali</p>
+    </header>
+
+    <main>
+        <!-- Summary Cards -->
+        <section class="summary-cards">
+            <div class="card">
+                <h3>Total Confirmed Cases</h3>
+                <p id="total-confirmed">-</p>
+            </div>
+            <div class="card">
+                <h3>Total Deaths</h3>
+                <p id="total-deaths">-</p>
+            </div>
+            <div class="card">
+                <h3>Total Active Cases</h3>
+                <p id="total-active">-</p>
+            </div>
+            <div class="card">
+                <h3>Mortality Rate</h3>
+                <p id="mortality-rate">-</p>
+            </div>
+        </section>
+
+        <!-- Query Section -->
+        <section class="query-section">
+            <div class="query-container">
+                <h2>Data Analysis & Queries</h2>
+                <div class="query-controls">
+                    <div class="control-group">
+                        <label for="countrySelect">Select Country:</label>
+                        <select id="countrySelect">
+                            <option value="all">All Countries</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="analysisType">Analysis Type:</label>
+                        <select id="analysisType">
+                            <option value="trends">Trends Over Time</option>
+                            <option value="comparison">Country Comparison</option>
+                            <option value="correlation">Correlation Analysis</option>
+                            <option value="prediction">Growth Prediction</option>
+                        </select>
+                    </div>
+                    <button id="runAnalysis">Run Analysis</button>
+                </div>
+                
+                <div class="results-section">
+                    <h3>Analysis Results</h3>
+                    <div id="analysisResults">
+                        <p>Select parameters and click "Run Analysis" to see results.</p>
+                    </div>
+                </div>
+                
+                <div class="data-science-section">
+                    <h3>Data Science Parameters</h3>
+                    <div class="parameters-grid">
+                        <div class="parameter-card">
+                            <h4>Case Fatality Rate</h4>
+                            <p id="cfr-value">-</p>
+                            <p class="description">Ratio of deaths to confirmed cases</p>
+                        </div>
+                        <div class="parameter-card">
+                            <h4>Recovery Rate</h4>
+                            <p id="recovery-rate">-</p>
+                            <p class="description">Ratio of recoveries to confirmed cases</p>
+                        </div>
+                        <div class="parameter-card">
+                            <h4>Growth Rate</h4>
+                            <p id="growth-rate">-</p>
+                            <p class="description">Daily increase in confirmed cases</p>
+                        </div>
+                        <div class="parameter-card">
+                            <h4>Active Case Rate</h4>
+                            <p id="active-rate">-</p>
+                            <p class="description">Ratio of active cases to population</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-section">
+            <div class="chart-container">
+                <h2>Global Trends Over Time</h2>
+                <canvas id="globalTrendsChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>Top 10 Countries by Confirmed Cases</h2>
+                <canvas id="top10ConfirmedChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>Top 10 Countries by Deaths</h2>
+                <canvas id="top10DeathsChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Data Table -->
+        <section class="data-table-section">
+            <h2>Global COVID-19 Data by Country</h2>
+            <div class="table-container">
+                <table id="dataTable">
+                    <thead>
+                        <tr>
+                            <th>Country</th>
+                            <th>Confirmed</th>
+                            <th>Deaths</th>
+                            <th>Recovered</th>
+                            <th>Active</th>
+                            <th>Mortality Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Data will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>COVID-19 Dashboard &copy; 2023 | Data updated as of March 9, 2023</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

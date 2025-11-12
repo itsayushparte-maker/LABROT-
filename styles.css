@@ -1,0 +1,253 @@
+/* Basic styles for a simple UI */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+header p {
+    margin: 0.5rem 0 0 0;
+    font-size: 1rem;
+}
+
+.attribution {
+    font-style: italic;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Summary Cards */
+.summary-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    flex: 1;
+    min-width: 200px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #003366;
+}
+
+.card p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #003366;
+    margin: 0;
+}
+
+/* Query Section */
+.query-section {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+.query-container h2 {
+    margin-top: 0;
+    color: #003366;
+    font-size: 1.3rem;
+}
+
+.query-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background-color: #f5f5f5;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.control-group label {
+    margin-bottom: 0.3rem;
+    font-weight: bold;
+}
+
+.control-group select {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+}
+
+#runAnalysis {
+    align-self: flex-end;
+    padding: 0.5rem 1rem;
+    background-color: #003366;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.results-section {
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+}
+
+.results-section h3 {
+    margin-top: 0;
+    color: #003366;
+}
+
+#analysisResults {
+    min-height: 50px;
+}
+
+.data-science-section {
+    margin-top: 1rem;
+}
+
+.data-science-section h3 {
+    color: #003366;
+}
+
+.parameters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.parameter-card {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    background-color: #f5f5f5;
+}
+
+.parameter-card h4 {
+    margin-top: 0;
+    color: #003366;
+}
+
+.parameter-card p {
+    margin: 0.5rem 0;
+}
+
+.parameter-card .description {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Charts Section */
+.charts-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.chart-container {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    flex: 1;
+    min-width: 300px;
+}
+
+.chart-container h2 {
+    margin-top: 0;
+    color: #003366;
+    font-size: 1.3rem;
+}
+
+/* Data Table Section */
+.data-table-section {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+.data-table-section h2 {
+    margin-top: 0;
+    color: #003366;
+    font-size: 1.3rem;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    padding: 0.5rem;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #003366;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Footer */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .summary-cards, .charts-section {
+        flex-direction: column;
+    }
+    
+    .card, .chart-container {
+        min-width: 100%;
+    }
+    
+    .query-controls {
+        flex-direction: column;
+    }
+    
+    .parameters-grid {
+        grid-template-columns: 1fr;
+    }
+}
